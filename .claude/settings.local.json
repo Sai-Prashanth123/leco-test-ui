@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(curl -s http://localhost:5000)",
+      "Bash(curl -s http://localhost:5002)",
+      "Bash(wc -l /Users/apple/Desktop/leco-UI-master/src/components/editor/*.jsx)"
+    ]
+  }
+}
